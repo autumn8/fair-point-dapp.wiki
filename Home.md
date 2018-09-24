@@ -1,4 +1,4 @@
-##Requirements
+## Requirements
 Currently this dapp requires the user to have metamask installed. A prompt to this effect will be added later, as well as uport functionality once UPORT play's nicely with web3 v1.
 
 ## Basic Flow
